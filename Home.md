@@ -1,11 +1,11 @@
 Welcome to the HalfBridge_LLC wiki!
 
 ## Research
-- [ ] Reading paper Slup263 
+- [x] Reading paper Slup263 
 - [ ] Reading Infineon and ST papers
 
 ## Simulation
-- [ ] OPEN loop simulation
+- [x] OPEN loop simulation
 - [ ] CLOSED loop simulation
 
 ## Design 
