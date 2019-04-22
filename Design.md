@@ -2,6 +2,8 @@ Welcome to the HalfBridge_LLC wiki!
 
 ## Design 
 
+![Schematic](https://github.com/anhvanthe/HalfBridge_LLC/blob/master/pic/topo.PNG)
+
 ### TODO
 1. Raw design, based on calculation (excel/Mathcad)
 * [ ] Transformer ratio (n)
