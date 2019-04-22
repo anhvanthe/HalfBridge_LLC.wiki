@@ -17,7 +17,7 @@ Design Scheme:
 
 ## Research
 - [x] Read paper Slup263 
-- [x ] Reading Infineon and ST papers
+- [ ] Reading Infineon and ST papers
 
 ## [Simulation](https://github.com/anhvanthe/HalfBridge_LLC/wiki/Simulation)
 - [x] OPEN loop simulation
