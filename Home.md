@@ -1,4 +1,19 @@
-Welcome to the HalfBridge_LLC wiki!
+# Welcome to the HalfBridge_LLC wiki!
+
+Design Scheme: 
+
+![](https://github.com/anhvanthe/HalfBridge_LLC/blob/master/pic/topo.PNG)
+
+## Specifications
+* Input: 220VAC with PFC rectifier (TBD)
+* Output: 12V/50A ~ 600W
+* Max Eff: 97%
+* Control: Digital
+* Operating Frequency: 80 - 210 kHz
+* Protection: ...
+* Dimension: ...
+
+
 
 ## Research
 - [x] Read paper Slup263 
