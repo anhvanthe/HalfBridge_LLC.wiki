@@ -19,11 +19,11 @@ Design Scheme:
 - [x] Read paper Slup263 
 - [x ] Reading Infineon and ST papers
 
-## Simulation
+## [https://github.com/anhvanthe/HalfBridge_LLC/wiki/Simulation](Simulation)
 - [x] OPEN loop simulation
 - [ ] CLOSED loop simulation
 
-## Design 
+## [https://github.com/anhvanthe/HalfBridge_LLC/wiki/Design](Design) 
 - [ ] Raw design, based on calculation (excel/Mathcad)
 - [ ] Select component and parameters (R, L, C, Transformer, Mosfet, Diode)
 - [ ] Listing components need buy/custom design
